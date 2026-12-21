@@ -304,7 +304,7 @@ def build_architecture(accent, fonts):
     w, h = 1200, 236
     nodes = [
         (44, "CLIENT", "React · WebSocket", "#61dafb"),
-        (276, "GATEWAY", "Rate Limit · JWT", accent),
+        (276, "GATEWAY", "OAuth2 · JWT · Limit", accent),
         (508, "SERVICES", "Spring · FastAPI", "#3ddc84"),
         (740, "EVENT BUS", "Apache Kafka", "#ff7a45"),
         (972, "STORAGE", "Postgres · Cache", VIOLET),

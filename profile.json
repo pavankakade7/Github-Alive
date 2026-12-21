@@ -16,7 +16,7 @@
     "Python FastAPI, Java Spring Boot & event-driven systems.",
     "Real-time APIs with Kafka, WebSockets & rate limiting."
   ],
-  "about": "Software Engineer with 3+ years of experience designing resilient backend systems and full-stack web applications using Python 3.11+ (FastAPI), Java (Spring Boot), and React. Experienced in system design fundamentals including rate limiting, event-driven architectures with Apache Kafka, real-time WebSockets, JWT security, and database replication.",
+  "about": "Software Engineer with 3+ years of experience designing resilient backend systems and full-stack web apps with Python 3.11+ (FastAPI), Java (Spring Boot), and React. Experienced in Spring Security, FastAPI Security, OAuth 2.0 & JWT, rate limiting, Apache Kafka, real-time WebSockets, and database replication.",
   "now": "building a social media platform (stealth) with FastAPI, Kafka & WebSockets.",
   "links": [
     {

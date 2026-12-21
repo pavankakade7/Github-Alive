@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="Software Engineer with 3+ years building scalable backends. Python FastAPI, Java Spring Boot &amp; event-driven systems. Real-time APIs with Kafka, WebSockets &amp; rate limiting. Software Engineer with 3+ years of experience designing resilient backend systems and full-stack web applications using Python 3.11+ (FastAPI), Java (Spring Boot), and React. Experienced in system design fundamentals including rate limiting, event-driven architectures with Apache Kafka, real-time WebSockets, JWT security, and database replication. Right now: building a social media platform (stealth) with FastAPI, Kafka &amp; WebSockets.">
+  <img src="assets/about.svg" width="100%" alt="Software Engineer with 3+ years building scalable backends. Python FastAPI, Java Spring Boot &amp; event-driven systems. Real-time APIs with Kafka, WebSockets &amp; rate limiting. Software Engineer with 3+ years of experience designing resilient backend systems and full-stack web apps with Python 3.11+ (FastAPI), Java (Spring Boot), and React. Experienced in Spring Security, FastAPI Security, OAuth 2.0 &amp; JWT, rate limiting, Apache Kafka, real-time WebSockets, and database replication. Right now: building a social media platform (stealth) with FastAPI, Kafka &amp; WebSockets.">
 </p>
 
 <p align="center">
