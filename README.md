@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Pavan Kakade. Software Developer at Zero Gravity Cybernetics / Java · Spring Boot · Python · FastAPI · Kafka · AWS · Docker.">
+  <img src="assets/hero.svg" width="100%" alt="Pavan Kakade. Software Developer at Zero Gravity Cybernetics / Java · Spring Boot · Python · FastAPI · Kafka · AWS · Docker · Distributed Systems.">
 </p>
 
 <p align="center">

@@ -106,8 +106,8 @@ def build_hero(p, accent, fonts):
     roles = " / ".join(role_lines)
     if len(role_lines) >= 2:
         l1, l2 = role_lines[0], role_lines[1]
-        fs1 = fit(l1, 30, 820, 0.49)
-        fs2 = fit(l2, 24, 820, 0.49)
+        fs1 = fit(l1, 30, 780, 0.49)
+        fs2 = fit(l2, 22, 780, 0.46)
         role_block = (
             f'<text x="64" y="248" class="sg5" font-size="{fs1}" fill="#e2e6f5">{esc(l1)}</text>'
             f'<text x="64" y="280" class="sg5" font-size="{fs2}" fill="#a9b5dc">{esc(l2).replace("·", f"<tspan fill=\"{accent}\">·</tspan>")}</text>'
