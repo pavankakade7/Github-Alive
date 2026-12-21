@@ -3,21 +3,21 @@
   "name": "Pavan Kakade",
   "accent": "#00e5ff",
   "roles": [
-    "Backend & Systems Engineer",
-    "Java & Python (FastAPI)",
-    "Kafka · WebSockets · Full-Stack"
+    "Software Engineer (3+ yrs)",
+    "Python (FastAPI) & Java (Spring Boot)",
+    "Kafka · WebSockets · System Design"
   ],
   "chips": [
     "@pavankakade7",
-    "Java · FastAPI · Kafka · System Design"
+    "3+ yrs · FastAPI · Spring Boot · Kafka"
   ],
   "headlines": [
-    "I engineer scalable APIs with Java, Spring Boot & FastAPI.",
-    "Real-time systems with Kafka, WebSockets & rate limiting.",
-    "Full-stack apps from microservices down to React UIs."
+    "Software Engineer with 3+ years building scalable backends.",
+    "Python FastAPI, Java Spring Boot & event-driven systems.",
+    "Real-time APIs with Kafka, WebSockets & rate limiting."
   ],
-  "about": "Software engineer building resilient backend systems and full-stack web apps with Java 21, Spring Boot, Python 3.11+ FastAPI, and React. Hands-on with system design fundamentals including rate limiting, event-driven architectures with Apache Kafka, real-time WebSockets, JWT security, and database replication.",
-  "now": "building event-driven APIs with FastAPI, Spring Boot, Kafka, and WebSockets.",
+  "about": "Software Engineer with 3+ years of experience designing resilient backend systems and full-stack web applications using Python 3.11+ (FastAPI), Java (Spring Boot), and React. Experienced in system design fundamentals including rate limiting, event-driven architectures with Apache Kafka, real-time WebSockets, JWT security, and database replication.",
+  "now": "building a social media platform (stealth) with FastAPI, Kafka & WebSockets.",
   "links": [
     {
       "kind": "linkedin",

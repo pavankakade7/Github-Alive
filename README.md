@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Pavan Kakade. Backend &amp; Systems Engineer / Java &amp; Python (FastAPI) / Kafka · WebSockets · Full-Stack.">
+  <img src="assets/hero.svg" width="100%" alt="Pavan Kakade. Software Engineer (3+ yrs) / Python (FastAPI) &amp; Java (Spring Boot) / Kafka · WebSockets · System Design.">
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="I engineer scalable APIs with Java, Spring Boot &amp; FastAPI. Real-time systems with Kafka, WebSockets &amp; rate limiting. Full-stack apps from microservices down to React UIs. Software engineer building resilient backend systems and full-stack web apps with Java 21, Spring Boot, Python 3.11+ FastAPI, and React. Hands-on with system design fundamentals including rate limiting, event-driven architectures with Apache Kafka, real-time WebSockets, JWT security, and database replication. Right now: building event-driven APIs with FastAPI, Spring Boot, Kafka, and WebSockets.">
+  <img src="assets/about.svg" width="100%" alt="Software Engineer with 3+ years building scalable backends. Python FastAPI, Java Spring Boot &amp; event-driven systems. Real-time APIs with Kafka, WebSockets &amp; rate limiting. Software Engineer with 3+ years of experience designing resilient backend systems and full-stack web applications using Python 3.11+ (FastAPI), Java (Spring Boot), and React. Experienced in system design fundamentals including rate limiting, event-driven architectures with Apache Kafka, real-time WebSockets, JWT security, and database replication. Right now: building a social media platform (stealth) with FastAPI, Kafka &amp; WebSockets.">
 </p>
 
 <p align="center">
