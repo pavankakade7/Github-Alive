@@ -7,7 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/pavan-kakade-9613241a8/"><img src="assets/link-1.svg" width="100%" alt="LinkedIn pavan-kakade"></a>
+  <a href="https://www.linkedin.com/in/pavan-kakade-9613241a8/"><img src="assets/link-1.svg" width="49%" alt="LinkedIn pavan-kakade"></a>
+  <a href="https://leetcode.com/u/pavankakade7777/"><img src="assets/link-2.svg" width="49%" alt="LeetCode pavankakade7777"></a>
 </p>
 
 <p align="center">

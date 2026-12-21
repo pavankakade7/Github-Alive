@@ -37,6 +37,7 @@ LINK_COLORS = {
     "instagram": "#ff5c8a",
     "youtube": "#ff4444",
     "linkedin": "#4ea3ff",
+    "leetcode": "#ffa116",
     "x": "#e8e8ef",
     "website": CYAN,
     "github": "#e8e8ef",
@@ -223,6 +224,11 @@ def link_icon(kind, c):
         return f'<rect x="-15" y="-11" width="30" height="22" rx="7" fill="{c}"/><polygon points="-4,-6 7,0 -4,6" fill="#090f28"/>'
     if kind == "linkedin":
         return f'<rect x="-13" y="-13" width="26" height="26" rx="5" fill="{c}"/><text y="7" text-anchor="middle" class="sg" font-size="17" fill="#090f28">in</text>'
+    if kind == "leetcode":
+        return (
+            f'<path d="M5 -12 L-8 1 L5 13" fill="none" stroke="{c}" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<path d="M-2 1 H12" fill="none" stroke="#e8e8ef" stroke-width="2.6" stroke-linecap="round"/>'
+        )
     if kind == "x":
         return f'<path d="M-10 -11 L10 11 M10 -11 L-10 11" stroke="{c}" stroke-width="3" stroke-linecap="round"/>'
     if kind == "website":

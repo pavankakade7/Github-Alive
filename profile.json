@@ -24,6 +24,12 @@
       "label": "LinkedIn",
       "handle": "pavan-kakade",
       "url": "https://www.linkedin.com/in/pavan-kakade-9613241a8/"
+    },
+    {
+      "kind": "leetcode",
+      "label": "LeetCode",
+      "handle": "pavankakade7777",
+      "url": "https://leetcode.com/u/pavankakade7777/"
     }
   ],
   "work_subtitle": "selected repositories",
