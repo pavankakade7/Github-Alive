@@ -1,0 +1,82 @@
+{
+  "username": "pavankakade7",
+  "name": "Pavan Kakade",
+  "accent": "#00e5ff",
+  "roles": [
+    "Java Backend Developer",
+    "Spring Boot & React",
+    "Full-Stack Builder"
+  ],
+  "chips": [
+    "@pavankakade7",
+    "building with Java & Spring"
+  ],
+  "headlines": [
+    "I engineer reliable backends with Java & Spring Boot.",
+    "Building full-stack apps with Spring Boot & React.",
+    "Exploring databases, security, and algorithms."
+  ],
+  "about": "Software developer focused on Java 21, Spring Boot microservices, and full-stack web apps. Across my repositories you will find an Airbnb-inspired booking backend with JWT and Stripe, Spring Boot + React projects, database replication experiments, and a Java sort visualizer.",
+  "now": "building scalable backend APIs and sharpening full-stack fundamentals.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "pavan-kakade",
+      "url": "https://www.linkedin.com/in/pavan-kakade-9613241a8/"
+    },
+    {
+      "kind": "x",
+      "label": "X / Twitter",
+      "handle": "@Pavank_07",
+      "url": "https://twitter.com/Pavank_07"
+    },
+    {
+      "kind": "instagram",
+      "label": "Instagram",
+      "handle": "@_.pavankakade._",
+      "url": "https://www.instagram.com/_.pavankakade._/"
+    }
+  ],
+  "work_subtitle": "selected repositories",
+  "projects": [
+    {
+      "repo": "Airbnb-Inspired-Backend-Platform",
+      "description": "Microservices booking backend with Java 21, Spring Boot 3.4, JWT auth, and Stripe.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "Spring-Boot-React-JS-Project",
+      "description": "Full-stack web app pairing a Spring Boot backend with a React JS frontend.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "Database-Management-System-Replication",
+      "description": "Java project exploring database management and replication mechanics.",
+      "language": "Java",
+      "language_color": "#b07219"
+    },
+    {
+      "repo": "Sort-Visualizer",
+      "description": "Interactive Java visualizer illustrating classic sorting algorithms in action.",
+      "language": "Java",
+      "language_color": "#b07219"
+    }
+  ],
+  "tools": [
+    "java",
+    "spring",
+    "react",
+    "js",
+    "python",
+    "html",
+    "css",
+    "postgres",
+    "php",
+    "git",
+    "github",
+    "vscode"
+  ]
+}
