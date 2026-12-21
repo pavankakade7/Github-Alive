@@ -233,7 +233,7 @@ def render(d):
     ]
 
     for i in range(70):
-        sx, sy, r = (i * 211 + 37) % W, (i * 97 + 11) % 330, 0.7 + (i % 3) * 0.45
+        sx, sy, r = (i * 211 + 37) % 835, (i * 97 + 11) % 330, 0.7 + (i % 3) * 0.45
         o.append(
             f'<circle cx="{sx}" cy="{sy}" r="{r}" fill="#fff" opacity=".4">'
             f'<animate attributeName="opacity" values=".1;.9;.1" dur="{2.5 + i % 6 * 0.7:.1f}s" '
@@ -292,14 +292,14 @@ def render(d):
         (px, py), b = peak_xy
         day = dt.date.fromisoformat(d["peak"]["date"]).strftime("%d %b %Y").lstrip("0")
         left = px > 600
-        lx = px - 190 if left else px + 30
-        ly = py - 62
+        lx = px - 196 if left else px + 30
+        ly = max(py - 62, 160)
         unit = "contribution" if d["peak"]["contributionCount"] == 1 else "contributions"
         inner = (
             f'<circle cx="{px:.1f}" cy="{py:.1f}" r="26" fill="url(#halo)">'
             '<animate attributeName="r" values="18;34;18" dur="2s" repeatCount="indefinite"/></circle>'
             f'<circle cx="{px:.1f}" cy="{py:.1f}" r="4" fill="{ACCENT}"/>'
-            f'<path d="M{px:.1f} {py:.1f} L{lx + (160 if left else 0):.1f} {ly + 24:.1f}" '
+            f'<path d="M{px:.1f} {py:.1f} L{lx + (166 if left else 0):.1f} {ly + 24:.1f}" '
             f'stroke="{ACCENT}" stroke-width="1.5" stroke-dasharray="3 3"/>'
             f'<rect x="{lx:.1f}" y="{ly:.1f}" width="166" height="48" rx="10" fill="#0c1228" stroke="{ACCENT}" stroke-opacity=".65"/>'
             f'<text x="{lx + 12:.1f}" y="{ly + 20:.1f}" {MONO} font-size="11.5" fill="{ACCENT}">best day · {day}</text>'
@@ -311,10 +311,11 @@ def render(d):
     o.append(f'<text x="44" y="56" {MONO} font-size="15" fill="{ACCENT}">~/year-in-code</text>')
     o.append(countup(44, 108, d["total"], 0.4, 46, "#ffffff"))
     day_word = "day" if d["active"] == 1 else "days"
+    contrib_word = "contribution" if d["total"] == 1 else "contributions"
     o.append(
         appear(
             f'<text x="44" y="136" {FONT} font-size="17" fill="#a9adc6">'
-            f'contributions in the last 12 months · {d["active"]} active {day_word}</text>',
+            f'{contrib_word} in the last 12 months · {d["active"]} active {day_word}</text>',
             1.2, 6,
         )
     )
@@ -332,7 +333,7 @@ def render(d):
         x, y = x0 + (i % 2) * (tw + gap), y0 + (i // 2) * (th + gap)
         b = 1.0 + i * 0.15
         inner = (
-            f'<rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="14" fill="#ffffff" fill-opacity=".06" stroke="#ffffff" stroke-opacity=".12"/>'
+            f'<rect x="{x}" y="{y}" width="{tw}" height="{th}" rx="14" fill="#090e26" fill-opacity=".72" stroke="#ffffff" stroke-opacity=".14"/>'
             f'<text x="{x + 14}" y="{y + 24}" {FONT} font-size="13" fill="#a9adc6">{label}</text>'
             f'<text x="{x + 14}" y="{y + 74}" {MONO} font-size="10.5" fill="#6d7190">{sub}</text>'
         )
