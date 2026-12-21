@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Pavan Kakade. Java Backend Developer / Spring Boot &amp; React / Full-Stack Builder.">
+  <img src="assets/hero.svg" width="100%" alt="Pavan Kakade. Backend &amp; Systems Engineer / Java &amp; Python (FastAPI) / Kafka · WebSockets · Full-Stack.">
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="I engineer reliable backends with Java &amp; Spring Boot. Building full-stack apps with Spring Boot &amp; React. Exploring databases, security, and algorithms. Software developer focused on Java 21, Spring Boot microservices, and full-stack web apps. Across my repositories you will find an Airbnb-inspired booking backend with JWT and Stripe, Spring Boot + React projects, database replication experiments, and a Java sort visualizer. Right now: building scalable backend APIs and sharpening full-stack fundamentals.">
+  <img src="assets/about.svg" width="100%" alt="I engineer scalable APIs with Java, Spring Boot &amp; FastAPI. Real-time systems with Kafka, WebSockets &amp; rate limiting. Full-stack apps from microservices down to React UIs. Software engineer building resilient backend systems and full-stack web apps with Java 21, Spring Boot, Python 3.11+ FastAPI, and React. Hands-on with system design fundamentals including rate limiting, event-driven architectures with Apache Kafka, real-time WebSockets, JWT security, and database replication. Right now: building event-driven APIs with FastAPI, Spring Boot, Kafka, and WebSockets.">
 </p>
 
 <p align="center">
@@ -18,13 +18,17 @@
 
 <p align="center">
   <a href="https://github.com/pavankakade7/Airbnb-Inspired-Backend-Platform"><img src="assets/project-1.svg" width="49%" alt="Airbnb-Inspired-Backend-Platform: Microservices booking backend with Java 21, Spring Boot 3.4, JWT auth, and Stripe."></a>
-  <a href="https://github.com/pavankakade7/Spring-Boot-React-JS-Project"><img src="assets/project-2.svg" width="49%" alt="Spring-Boot-React-JS-Project: Full-stack web app pairing a Spring Boot backend with a React JS frontend."></a>
-  <a href="https://github.com/pavankakade7/Database-Management-System-Replication"><img src="assets/project-3.svg" width="49%" alt="Database-Management-System-Replication: Java project exploring database management and replication mechanics."></a>
-  <a href="https://github.com/pavankakade7/Sort-Visualizer"><img src="assets/project-4.svg" width="49%" alt="Sort-Visualizer: Interactive Java visualizer illustrating classic sorting algorithms in action."></a>
+  <a href="https://github.com/pavankakade7/Spring-Boot-React-JS-Project"><img src="assets/project-2.svg" width="49%" alt="Spring-Boot-React-JS-Project: Full-stack web app pairing a Spring Boot REST backend with a React JS frontend."></a>
+  <a href="https://github.com/pavankakade7/Stock-Price-Prediction-Model"><img src="assets/project-3.svg" width="49%" alt="Stock-Price-Prediction-Model: Python-based stock price prediction model exploring data modeling and forecasting."></a>
+  <a href="https://github.com/pavankakade7/Database-Management-System-Replication"><img src="assets/project-4.svg" width="49%" alt="Database-Management-System-Replication: Exploration of database management and replication concepts for reliable systems."></a>
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, spring, react, js, python, html, css, postgres, php, git, github, vscode">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, spring, py, fastapi, kafka, react, js, postgres, docker, git, github, vscode">
+</p>
+
+<p align="center">
+  <img src="assets/architecture.svg" width="100%" alt="System design flow: React and WebSockets to Rate Limiting and JWT Gateway to Spring Boot and FastAPI services to Apache Kafka event bus to Postgres and cache.">
 </p>
 
 <p align="center">

@@ -3,21 +3,21 @@
   "name": "Pavan Kakade",
   "accent": "#00e5ff",
   "roles": [
-    "Java Backend Developer",
-    "Spring Boot & React",
-    "Full-Stack Builder"
+    "Backend & Systems Engineer",
+    "Java & Python (FastAPI)",
+    "Kafka · WebSockets · Full-Stack"
   ],
   "chips": [
     "@pavankakade7",
-    "building with Java & Spring"
+    "Java · FastAPI · Kafka · System Design"
   ],
   "headlines": [
-    "I engineer reliable backends with Java & Spring Boot.",
-    "Building full-stack apps with Spring Boot & React.",
-    "Exploring databases, security, and algorithms."
+    "I engineer scalable APIs with Java, Spring Boot & FastAPI.",
+    "Real-time systems with Kafka, WebSockets & rate limiting.",
+    "Full-stack apps from microservices down to React UIs."
   ],
-  "about": "Software developer focused on Java 21, Spring Boot microservices, and full-stack web apps. Across my repositories you will find an Airbnb-inspired booking backend with JWT and Stripe, Spring Boot + React projects, database replication experiments, and a Java sort visualizer.",
-  "now": "building scalable backend APIs and sharpening full-stack fundamentals.",
+  "about": "Software engineer building resilient backend systems and full-stack web apps with Java 21, Spring Boot, Python 3.11+ FastAPI, and React. Hands-on with system design fundamentals including rate limiting, event-driven architectures with Apache Kafka, real-time WebSockets, JWT security, and database replication.",
+  "now": "building event-driven APIs with FastAPI, Spring Boot, Kafka, and WebSockets.",
   "links": [
     {
       "kind": "linkedin",
@@ -48,33 +48,33 @@
     },
     {
       "repo": "Spring-Boot-React-JS-Project",
-      "description": "Full-stack web app pairing a Spring Boot backend with a React JS frontend.",
-      "language": "Java",
-      "language_color": "#b07219"
+      "description": "Full-stack web app pairing a Spring Boot REST backend with a React JS frontend.",
+      "language": "React / Java",
+      "language_color": "#61dafb"
+    },
+    {
+      "repo": "Stock-Price-Prediction-Model",
+      "description": "Python-based stock price prediction model exploring data modeling and forecasting.",
+      "language": "Python",
+      "language_color": "#3572A5"
     },
     {
       "repo": "Database-Management-System-Replication",
-      "description": "Java project exploring database management and replication mechanics.",
-      "language": "Java",
-      "language_color": "#b07219"
-    },
-    {
-      "repo": "Sort-Visualizer",
-      "description": "Interactive Java visualizer illustrating classic sorting algorithms in action.",
-      "language": "Java",
-      "language_color": "#b07219"
+      "description": "Exploration of database management and replication concepts for reliable systems.",
+      "language": "Systems / Java",
+      "language_color": "#00e5ff"
     }
   ],
   "tools": [
     "java",
     "spring",
+    "py",
+    "fastapi",
+    "kafka",
     "react",
     "js",
-    "python",
-    "html",
-    "css",
     "postgres",
-    "php",
+    "docker",
     "git",
     "github",
     "vscode"

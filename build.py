@@ -294,6 +294,51 @@ def build_project_card(pr, acc, fonts):
     )
 
 
+def build_architecture(accent, fonts):
+    w, h = 1200, 236
+    nodes = [
+        (44, "CLIENT", "React · WebSocket", "#61dafb"),
+        (276, "GATEWAY", "Rate Limit · JWT", accent),
+        (508, "SERVICES", "Spring · FastAPI", "#3ddc84"),
+        (740, "EVENT BUS", "Apache Kafka", "#ff7a45"),
+        (972, "STORAGE", "Postgres · Cache", VIOLET),
+    ]
+    bw, bh, by = 184, 88, 92
+    parts = [
+        f'<text x="{w - 34}" y="44" class="in" font-size="15" fill="#9aa0c4" text-anchor="end">live request &amp; event flow</text>'
+    ]
+    # Connecting pipes + animated glowing packets
+    for i in range(len(nodes) - 1):
+        x1 = nodes[i][0] + bw
+        x2 = nodes[i + 1][0]
+        cy = by + bh / 2
+        col = nodes[i + 1][3]
+        parts.append(
+            f'<line x1="{x1}" y1="{cy}" x2="{x2}" y2="{cy}" stroke="#ffffff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="5 5"/>'
+            f'<circle cy="{cy}" r="4.5" fill="{col}">'
+            f'<animate attributeName="cx" values="{x1};{x2}" dur="1.6s" begin="{i * 0.35:.2f}s" repeatCount="indefinite"/>'
+            f'<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.6s" begin="{i * 0.35:.2f}s" repeatCount="indefinite"/>'
+            '</circle>'
+        )
+    # System nodes
+    for i, (x, tag, label, col) in enumerate(nodes):
+        parts.append(
+            f'<g>'
+            f'<rect x="{x}" y="{by}" width="{bw}" height="{bh}" rx="14" fill="#090e26" fill-opacity=".85" stroke="{col}" stroke-opacity=".55" stroke-width="1.4"/>'
+            f'<circle cx="{x + 18}" cy="{by + 24}" r="4.5" fill="{col}">'
+            f'<animate attributeName="opacity" values="1;.35;1" dur="2.2s" begin="{i * 0.3:.2f}s" repeatCount="indefinite"/></circle>'
+            f'<text x="{x + 30}" y="{by + 28}" {MONO} font-size="11.5" fill="{col}">{tag}</text>'
+            f'<text x="{x + bw / 2}" y="{by + 61}" class="sg" font-size="16" fill="#ffffff" text-anchor="middle">{esc(label)}</text>'
+            f'</g>'
+        )
+    # Subtle footer caption
+    parts.append(
+        f'<text x="34" y="{h - 20}" {MONO} font-size="12" fill="#7c84ad">'
+        'real-time sockets · token-bucket rate limiting · async event streaming · microservices</text>'
+    )
+    return panel(w, h, "~/system-design", "".join(parts), "System design flow: React and WebSockets, Rate Limiting and JWT Gateway, Spring Boot and FastAPI services, Apache Kafka event bus, Postgres and cache", accent, fonts)
+
+
 def build_tools(ids, accent, fonts):
     w = 1200
     n = len(ids)
@@ -345,6 +390,7 @@ def main():
         )
     if p.get("tools"):
         (out / "assets/tools.svg").write_text(build_tools(p["tools"], accent, fonts), encoding="utf-8")
+    (out / "assets/architecture.svg").write_text(build_architecture(accent, fonts), encoding="utf-8")
 
     md = [
         f'<p align="center">\n  <img src="assets/hero.svg" width="100%" alt="{esc(p["name"])}. {esc(" / ".join(p["roles"]))}.">\n</p>',
@@ -374,6 +420,10 @@ def main():
         md.append(
             f'<p align="center">\n  <img src="assets/tools.svg" width="100%" alt="Tools I use: {esc(", ".join(p["tools"]))}">\n</p>'
         )
+    md.append(
+        '<p align="center">\n  <img src="assets/architecture.svg" width="100%" '
+        'alt="System design flow: React and WebSockets to Rate Limiting and JWT Gateway to Spring Boot and FastAPI services to Apache Kafka event bus to Postgres and cache.">\n</p>'
+    )
     md.append(
         f'<p align="center">\n  <img src="profile/city-3d.svg" width="100%" '
         f'alt="{esc(user)}\'s last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">\n</p>'
