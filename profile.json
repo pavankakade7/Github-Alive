@@ -3,21 +3,21 @@
   "name": "Pavan Kakade",
   "accent": "#00e5ff",
   "roles": [
-    "Software Engineer (3+ yrs)",
-    "Python (FastAPI) & Java (Spring Boot)",
-    "Kafka · WebSockets · System Design"
+    "Software Developer @ Zero Gravity Cybernetics",
+    "Java · Spring Boot · FastAPI · Kafka",
+    "AWS · Kubernetes · Distributed Systems"
   ],
   "chips": [
     "@pavankakade7",
-    "3+ yrs · FastAPI · Spring Boot · Kafka"
+    "3 yrs · Pune, India · Open to connect"
   ],
   "headlines": [
-    "Software Engineer with 3+ years building scalable backends.",
-    "Python FastAPI, Java Spring Boot & event-driven systems.",
-    "Real-time APIs with Kafka, WebSockets & rate limiting."
+    "3 years shipping scalable microservices & distributed systems.",
+    "12+ production modules powering real-time social platforms.",
+    "Built an AI SaaS handling 50K+ req/day with Spring AI & K8s."
   ],
-  "about": "Software Engineer with 3+ years of experience building scalable REST APIs and real-time systems using Python 3.11+ (FastAPI), Java (Spring Boot), and React. Hands-on with Spring & FastAPI Security, OAuth 2.0, JWT, Keycloak, OTP & encrypted messaging, Kafka, Redis, PostgreSQL, Docker, Jenkins CI/CD, and AWS (S3, EC2, Lambda).",
-  "now": "building a stealth social media platform with FastAPI, Kafka, Redis & AWS.",
+  "about": "Software Developer at Zero Gravity Cybernetics (Pune, 3 yrs) building scalable backends with Java, Spring Boot, Python 3.11+ FastAPI, Kafka, Redis, PostgreSQL, AWS, and Kubernetes. Shipped 12+ production modules for a social platform (auth, feeds, GDPR, WebSockets/SSE) and an AI SaaS handling 50K+ req/day.",
+  "now": "building real-time social & AI platforms with FastAPI, Spring Boot, Kafka & K8s.",
   "links": [
     {
       "kind": "linkedin",
@@ -65,12 +65,12 @@
     "py",
     "fastapi",
     "kafka",
-    "postgres",
     "redis",
+    "postgres",
+    "aws",
+    "kubernetes",
     "docker",
     "jenkins",
-    "aws",
-    "react",
-    "git"
+    "react"
   ]
 }

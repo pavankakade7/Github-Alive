@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Pavan Kakade. Software Engineer (3+ yrs) / Python (FastAPI) &amp; Java (Spring Boot) / Kafka · WebSockets · System Design.">
+  <img src="assets/hero.svg" width="100%" alt="Pavan Kakade. Software Developer @ Zero Gravity Cybernetics / Java · Spring Boot · FastAPI · Kafka / AWS · Kubernetes · Distributed Systems.">
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="Software Engineer with 3+ years building scalable backends. Python FastAPI, Java Spring Boot &amp; event-driven systems. Real-time APIs with Kafka, WebSockets &amp; rate limiting. Software Engineer with 3+ years of experience building scalable REST APIs and real-time systems using Python 3.11+ (FastAPI), Java (Spring Boot), and React. Hands-on with Spring &amp; FastAPI Security, OAuth 2.0, JWT, Keycloak, OTP &amp; encrypted messaging, Kafka, Redis, PostgreSQL, Docker, Jenkins CI/CD, and AWS (S3, EC2, Lambda). Right now: building a stealth social media platform with FastAPI, Kafka, Redis &amp; AWS.">
+  <img src="assets/about.svg" width="100%" alt="3 years shipping scalable microservices &amp; distributed systems. 12+ production modules powering real-time social platforms. Built an AI SaaS handling 50K+ req/day with Spring AI &amp; K8s. Software Developer at Zero Gravity Cybernetics (Pune, 3 yrs) building scalable backends with Java, Spring Boot, Python 3.11+ FastAPI, Kafka, Redis, PostgreSQL, AWS, and Kubernetes. Shipped 12+ production modules for a social platform (auth, feeds, GDPR, WebSockets/SSE) and an AI SaaS handling 50K+ req/day. Right now: building real-time social &amp; AI platforms with FastAPI, Spring Boot, Kafka &amp; K8s.">
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, spring, py, fastapi, kafka, postgres, redis, docker, jenkins, aws, react, git">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, spring, py, fastapi, kafka, redis, postgres, aws, kubernetes, docker, jenkins, react">
 </p>
 
 <p align="center">
