@@ -311,48 +311,127 @@ def build_project_card(pr, acc, fonts):
 
 
 def build_architecture(accent, fonts):
-    w, h = 1200, 236
-    nodes = [
-        (44, "CLIENT", "WebSocket · SSE", "#61dafb"),
-        (276, "AUTH & EDGE", "Keycloak · OAuth2", accent),
-        (508, "SERVICES", "Spring · FastAPI", "#3ddc84"),
-        (740, "EVENTS", "Kafka · Redis", "#ff7a45"),
-        (972, "INFRA & DB", "AWS · K8s · PG", VIOLET),
-    ]
-    bw, bh, by = 184, 88, 92
-    parts = [
-        f'<text x="{w - 34}" y="44" class="in" font-size="15" fill="#9aa0c4" text-anchor="end">live request &amp; event flow</text>'
-    ]
-    # Connecting pipes + animated glowing packets
-    for i in range(len(nodes) - 1):
-        x1 = nodes[i][0] + bw
-        x2 = nodes[i + 1][0]
-        cy = by + bh / 2
-        col = nodes[i + 1][3]
-        parts.append(
-            f'<line x1="{x1}" y1="{cy}" x2="{x2}" y2="{cy}" stroke="#ffffff" stroke-opacity=".18" stroke-width="2" stroke-dasharray="5 5"/>'
-            f'<circle cy="{cy}" r="4.5" fill="{col}">'
-            f'<animate attributeName="cx" values="{x1};{x2}" dur="1.6s" begin="{i * 0.35:.2f}s" repeatCount="indefinite"/>'
-            f'<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.15;.85;1" dur="1.6s" begin="{i * 0.35:.2f}s" repeatCount="indefinite"/>'
-            '</circle>'
-        )
-    # System nodes
-    for i, (x, tag, label, col) in enumerate(nodes):
-        parts.append(
+    w, h = 1200, 466
+    # Subtle helper for rounded enterprise boxes
+    def box(x, y, bw, bh, tag, title, sub, col, pulse_begin=0.0):
+        return (
             f'<g>'
-            f'<rect x="{x}" y="{by}" width="{bw}" height="{bh}" rx="14" fill="#090e26" fill-opacity=".85" stroke="{col}" stroke-opacity=".55" stroke-width="1.4"/>'
-            f'<circle cx="{x + 18}" cy="{by + 24}" r="4.5" fill="{col}">'
-            f'<animate attributeName="opacity" values="1;.35;1" dur="2.2s" begin="{i * 0.3:.2f}s" repeatCount="indefinite"/></circle>'
-            f'<text x="{x + 30}" y="{by + 28}" {MONO} font-size="11.5" fill="{col}">{tag}</text>'
-            f'<text x="{x + bw / 2}" y="{by + 61}" class="sg" font-size="16" fill="#ffffff" text-anchor="middle">{esc(label)}</text>'
+            f'<rect x="{x}" y="{y}" width="{bw}" height="{bh}" rx="12" fill="#0b1330" fill-opacity=".92" stroke="{col}" stroke-opacity=".55" stroke-width="1.35"/>'
+            f'<rect x="{x}" y="{y}" width="5" height="{bh}" rx="2.5" fill="{col}" fill-opacity=".85"/>'
+            f'<circle cx="{x + bw - 16}" cy="{y + 16}" r="3.6" fill="{col}">'
+            f'<animate attributeName="opacity" values="1;.3;1" dur="2.4s" begin="{pulse_begin:.2f}s" repeatCount="indefinite"/></circle>'
+            f'<text x="{x + 16}" y="{y + 21}" {MONO} font-size="10.5" fill="{col}">{esc(tag)}</text>'
+            f'<text x="{x + 16}" y="{y + 42}" class="sg" font-size="15.5" fill="#ffffff">{esc(title)}</text>'
+            f'<text x="{x + 16}" y="{y + 60}" class="in" font-size="11.5" fill="#9ea8cc">{esc(sub)}</text>'
             f'</g>'
         )
-    # Subtle footer caption
+
+    def pipe(x1, y1, x2, y2, col, begin=0.0, dur=1.8, dash="4 4"):
+        return (
+            f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="#ffffff" stroke-opacity=".18" stroke-width="1.7" stroke-dasharray="{dash}"/>'
+            f'<circle r="3.8" fill="{col}">'
+            f'<animate attributeName="cx" values="{x1};{x2}" dur="{dur}s" begin="{begin:.2f}s" repeatCount="indefinite"/>'
+            f'<animate attributeName="cy" values="{y1};{y2}" dur="{dur}s" begin="{begin:.2f}s" repeatCount="indefinite"/>'
+            f'<animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.88;1" dur="{dur}s" begin="{begin:.2f}s" repeatCount="indefinite"/>'
+            f'</circle>'
+        )
+
+    def label_pill(x, y, text, col="#a9b5dc"):
+        pw = len(text) * 6.8 + 16
+        return (
+            f'<rect x="{x - pw / 2:.1f}" y="{y - 10}" width="{pw:.1f}" height="18" rx="9" fill="#070d22" stroke="#ffffff" stroke-opacity=".14"/>'
+            f'<text x="{x}" y="{y + 2.5}" text-anchor="middle" {MONO} font-size="9.5" fill="{col}">{esc(text)}</text>'
+        )
+
+    parts = [
+        f'<text x="{w - 34}" y="44" class="in" font-size="14" fill="#9aa0c4" text-anchor="end">social media platform · distributed architecture</text>',
+        # Subtle zone backgrounds
+        '<rect x="34" y="66" width="1132" height="86" rx="14" fill="#ffffff" fill-opacity=".02" stroke="#ffffff" stroke-opacity=".06"/>',
+        f'<text x="48" y="83" {MONO} font-size="9.5" fill="#6f7aa4">EDGE &amp; GATEWAY</text>',
+        '<rect x="34" y="168" width="1132" height="122" rx="14" fill="#00e5ff" fill-opacity=".025" stroke="#00e5ff" stroke-opacity=".16" stroke-dasharray="6 5"/>',
+        f'<text x="48" y="186" {MONO} font-size="9.5" fill="{accent}">KUBERNETES CLUSTER · DOCKER MICROSERVICES</text>',
+        '<rect x="34" y="306" width="1132" height="106" rx="14" fill="#7c6aff" fill-opacity=".025" stroke="#7c6aff" stroke-opacity=".16"/>',
+        f'<text x="48" y="324" {MONO} font-size="9.5" fill="#a89cff">MESSAGING, CACHING &amp; PERSISTENCE</text>',
+    ]
+
+    # Row 1: Clients -> Gateway -> Auth -> CDN/S3
+    parts.append(box(52, 92, 230, 50, "CLIENT", "Web & Mobile", "HTTP/2 · WebSockets · SSE", "#61dafb", 0.0))
+    # wait use full 72px height inside taller row? Adjust height cleanly:
+    # Rebuild rows with clean 72px cards
+    parts = [
+        f'<text x="{w - 34}" y="44" class="in" font-size="14" fill="#9aa0c4" text-anchor="end">social media platform · reference architecture</text>',
+        # Zone 1: Edge & Security
+        '<rect x="34" y="64" width="1132" height="106" rx="14" fill="#ffffff" fill-opacity=".025" stroke="#ffffff" stroke-opacity=".08"/>',
+        f'<text x="48" y="81" {MONO} font-size="9.5" fill="#7e89b3">EDGE, GATEWAY &amp; SECURITY</text>',
+        # Zone 2: Compute / Microservices
+        '<rect x="34" y="186" width="1132" height="106" rx="14" fill="#00e5ff" fill-opacity=".025" stroke="#00e5ff" stroke-opacity=".18" stroke-dasharray="6 5"/>',
+        f'<text x="48" y="203" {MONO} font-size="9.5" fill="{accent}">AWS EKS / KUBERNETES · DOCKER MICROSERVICES</text>',
+        # Zone 3: Messaging & Data
+        '<rect x="34" y="308" width="1132" height="106" rx="14" fill="#7c6aff" fill-opacity=".03" stroke="#7c6aff" stroke-opacity=".18"/>',
+        f'<text x="48" y="325" {MONO} font-size="9.5" fill="#b4a7ff">EVENT STREAMING, CACHE &amp; DATA LAYER</text>',
+    ]
+
+    # Row 1 cards (y=90, h=70)
+    parts.append(box(50, 90, 240, 70, "01 · CLIENTS", "Web & Mobile Apps", "REST · WebSockets · SSE", "#61dafb", 0.0))
+    parts.append(box(350, 90, 250, 70, "02 · API GATEWAY", "Edge & Rate Limiting", "Load Balancer · TLS · Throttling", accent, 0.3))
+    parts.append(box(660, 90, 240, 70, "03 · IAM / SECURITY", "Keycloak & OAuth 2.0", "JWT · RBAC · OTP Auth", "#f5b942", 0.6))
+    parts.append(box(952, 90, 198, 70, "04 · OBJECT STORAGE", "AWS S3 & CDN", "Media · Assets · Lambda", "#ff9900", 0.9))
+
+    # Row 2 cards (y=212, h=70)
+    parts.append(box(50, 212, 330, 70, "05 · CORE BACKEND", "Feed, Social Graph & GDPR", "Java 17 · Spring Boot · Microservices", "#3ddc84", 0.2))
+    parts.append(box(435, 212, 330, 70, "06 · REAL-TIME API", "Chat, Stories & Media", "Python 3.11+ · FastAPI · WebSockets", "#4ea3ff", 0.5))
+    parts.append(box(820, 212, 330, 70, "07 · AI & NOTIFICATIONS", "Async Workers & AI SaaS", "Spring AI · Push · 50K+ req/day", "#ff7a45", 0.8))
+
+    # Row 3 cards (y=334, h=70)
+    parts.append(box(50, 334, 330, 70, "08 · EVENT BUS", "Apache Kafka", "Topics · Fan-out · Async Streams", "#ff7a45", 0.4))
+    parts.append(box(435, 334, 330, 70, "09 · IN-MEMORY CACHE", "Redis Cluster", "Feed Cache · Sessions · Pub/Sub", "#ff5c8a", 0.7))
+    parts.append(box(820, 334, 330, 70, "10 · PRIMARY DB", "PostgreSQL", "Primary + Read Replica · Sharded", VIOLET, 1.0))
+
+    # Horizontal pipes Row 1
+    parts.append(pipe(290, 125, 350, 125, "#61dafb", 0.0, 1.6))
+    parts.append(pipe(600, 125, 660, 125, "#f5b942", 0.4, 1.6))
+    parts.append(pipe(900, 125, 952, 125, "#ff9900", 0.8, 1.6))
+
+    # Vertical pipes Row 1 -> Row 2
+    parts.append(pipe(475, 160, 215, 212, "#3ddc84", 0.2, 2.0))
+    parts.append(pipe(475, 160, 600, 212, "#4ea3ff", 0.5, 2.0))
+    parts.append(pipe(1051, 212, 1051, 160, "#ff9900", 0.9, 2.0))
+
+    # Horizontal pipes Row 2
+    parts.append(pipe(380, 247, 435, 247, accent, 0.3, 1.7))
+    parts.append(pipe(765, 247, 820, 247, "#ff7a45", 0.6, 1.7))
+
+    # Vertical pipes Row 2 -> Row 3
+    parts.append(pipe(215, 282, 215, 334, "#ff7a45", 0.1, 1.9))
+    parts.append(pipe(600, 282, 600, 334, "#ff5c8a", 0.4, 1.9))
+    parts.append(pipe(985, 282, 985, 334, VIOLET, 0.7, 1.9))
+
+    # Horizontal pipes Row 3
+    parts.append(pipe(380, 369, 435, 369, "#ff5c8a", 0.5, 1.8))
+    parts.append(pipe(765, 369, 820, 369, VIOLET, 0.8, 1.8))
+
+    # Flow labels
+    parts.append(label_pill(320, 125, "HTTPS"))
+    parts.append(label_pill(630, 125, "AUTH"))
+    parts.append(label_pill(330, 187, "SYNC REST", "#3ddc84"))
+    parts.append(label_pill(550, 187, "WS / SSE", "#4ea3ff"))
+    parts.append(label_pill(1051, 187, "MEDIA", "#ff9900"))
+    parts.append(label_pill(215, 308, "PRODUCE", "#ff7a45"))
+    parts.append(label_pill(600, 308, "CACHE", "#ff5c8a"))
+    parts.append(label_pill(985, 308, "SQL R/W", "#b4a7ff"))
+
+    # Bottom DevOps / CI-CD footer bar
     parts.append(
-        f'<text x="34" y="{h - 20}" {MONO} font-size="12" fill="#7c84ad">'
-        '50K+ req/day · Spring AI · RBAC · JWT · rate limiting · Docker · Jenkins CI/CD · S3 · EC2 · Lambda</text>'
+        f'<rect x="34" y="424" width="1132" height="28" rx="8" fill="#090e26" fill-opacity=".8" stroke="#ffffff" stroke-opacity=".08"/>'
+        f'<text x="50" y="442" {MONO} font-size="10.5" fill="{accent}">CI/CD &amp; OPS</text>'
+        f'<text x="150" y="442" {MONO} font-size="10.5" fill="#9ea8cc">'
+        'Jenkins CI/CD  ·  Docker  ·  AWS (EC2, S3, Lambda)  ·  Kubernetes  ·  Zero-Downtime Deploys  ·  Encryption &amp; GDPR</text>'
     )
-    return panel(w, h, "~/system-design", "".join(parts), "System design flow: React and WebSockets, Rate Limiting and JWT Gateway, Spring Boot and FastAPI services, Apache Kafka event bus, Postgres and cache", accent, fonts)
+    return panel(
+        w, h, "~/system-design", "".join(parts),
+        "Social media platform distributed architecture: Clients, API Gateway with rate limiting, Keycloak OAuth2 JWT, AWS S3, Spring Boot microservices, FastAPI WebSockets, Spring AI, Apache Kafka, Redis, and PostgreSQL",
+        accent, fonts,
+    )
 
 
 def build_tools(ids, accent, fonts):
