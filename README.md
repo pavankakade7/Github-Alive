@@ -7,9 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/pavan-kakade-9613241a8/"><img src="assets/link-1.svg" width="32%" alt="LinkedIn pavan-kakade"></a>
-  <a href="https://twitter.com/Pavank_07"><img src="assets/link-2.svg" width="32%" alt="X / Twitter @Pavank_07"></a>
-  <a href="https://www.instagram.com/_.pavankakade._/"><img src="assets/link-3.svg" width="32%" alt="Instagram @_.pavankakade._"></a>
+  <a href="https://www.linkedin.com/in/pavan-kakade-9613241a8/"><img src="assets/link-1.svg" width="100%" alt="LinkedIn pavan-kakade"></a>
 </p>
 
 <p align="center">

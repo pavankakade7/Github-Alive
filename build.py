@@ -374,7 +374,7 @@ def main():
     (out / "assets/about.svg").write_text(about_svg, encoding="utf-8")
 
     links = p.get("links", [])[:4]
-    link_w = 585 if len(links) <= 2 else 390
+    link_w = 1200 if len(links) == 1 else (585 if len(links) == 2 else 390)
     for i, link in enumerate(links):
         (out / f"assets/link-{i + 1}.svg").write_text(build_link(link, accent, fonts, width=link_w), encoding="utf-8")
 
@@ -397,7 +397,7 @@ def main():
         f'<p align="center">\n  <img src="assets/about.svg" width="100%" alt="{esc(about_label)}">\n</p>',
     ]
     if links:
-        pct = 49 if len(links) == 2 else (96 // len(links))
+        pct = 100 if len(links) == 1 else (49 if len(links) == 2 else (96 // len(links)))
         md.append(
             '<p align="center">\n'
             + "\n".join(
