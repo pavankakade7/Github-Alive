@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="Software Engineer with 3+ years building scalable backends. Python FastAPI, Java Spring Boot &amp; event-driven systems. Real-time APIs with Kafka, WebSockets &amp; rate limiting. Software Engineer with 3+ years of experience designing resilient backend systems and full-stack web apps with Python 3.11+ (FastAPI), Java (Spring Boot), and React. Experienced in Spring Security, FastAPI Security, OAuth 2.0 &amp; JWT, rate limiting, Apache Kafka, real-time WebSockets, and database replication. Right now: building a social media platform (stealth) with FastAPI, Kafka &amp; WebSockets.">
+  <img src="assets/about.svg" width="100%" alt="Software Engineer with 3+ years building scalable backends. Python FastAPI, Java Spring Boot &amp; event-driven systems. Real-time APIs with Kafka, WebSockets &amp; rate limiting. Software Engineer with 3+ years of experience building scalable REST APIs and real-time systems using Python 3.11+ (FastAPI), Java (Spring Boot), and React. Hands-on with Spring &amp; FastAPI Security, OAuth 2.0, JWT, Keycloak, OTP &amp; encrypted messaging, Kafka, Redis, PostgreSQL, Docker, Jenkins CI/CD, and AWS (S3, EC2, Lambda). Right now: building a stealth social media platform with FastAPI, Kafka, Redis &amp; AWS.">
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, spring, py, fastapi, kafka, react, js, postgres, docker, git, github, vscode">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, spring, py, fastapi, kafka, postgres, redis, docker, jenkins, aws, react, git">
 </p>
 
 <p align="center">

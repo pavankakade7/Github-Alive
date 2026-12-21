@@ -304,10 +304,10 @@ def build_architecture(accent, fonts):
     w, h = 1200, 236
     nodes = [
         (44, "CLIENT", "React · WebSocket", "#61dafb"),
-        (276, "GATEWAY", "OAuth2 · JWT · Limit", accent),
-        (508, "SERVICES", "Spring · FastAPI", "#3ddc84"),
-        (740, "EVENT BUS", "Apache Kafka", "#ff7a45"),
-        (972, "STORAGE", "Postgres · Cache", VIOLET),
+        (276, "AUTH & EDGE", "OAuth2 · Keycloak", accent),
+        (508, "SERVICES", "FastAPI · Spring", "#3ddc84"),
+        (740, "EVENTS", "Kafka · Redis", "#ff7a45"),
+        (972, "CLOUD & DB", "AWS · Postgres", VIOLET),
     ]
     bw, bh, by = 184, 88, 92
     parts = [
@@ -340,7 +340,7 @@ def build_architecture(accent, fonts):
     # Subtle footer caption
     parts.append(
         f'<text x="34" y="{h - 20}" {MONO} font-size="12" fill="#7c84ad">'
-        'real-time sockets · token-bucket rate limiting · async event streaming · microservices</text>'
+        'OTP · JWT · chat encryption · rate limiting · Docker · Jenkins CI/CD · S3 · EC2 · Lambda</text>'
     )
     return panel(w, h, "~/system-design", "".join(parts), "System design flow: React and WebSockets, Rate Limiting and JWT Gateway, Spring Boot and FastAPI services, Apache Kafka event bus, Postgres and cache", accent, fonts)
 
