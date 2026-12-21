@@ -102,9 +102,19 @@ def build_hero(p, accent, fonts):
     w, h = 1200, 400
     name = p["name"]
     ns = fit(name, 92, 800, 0.58)
-    roles = " / ".join(p["roles"])
-    rs = fit(roles, 28, 840, 0.50)
-    role_svg = f' <tspan fill="{accent}">/</tspan> '.join(esc(r) for r in p["roles"])
+    role_lines = p.get("roles", [])[:2]
+    roles = " / ".join(role_lines)
+    if len(role_lines) >= 2:
+        l1, l2 = role_lines[0], role_lines[1]
+        fs1 = fit(l1, 30, 820, 0.49)
+        fs2 = fit(l2, 24, 820, 0.49)
+        role_block = (
+            f'<text x="64" y="248" class="sg5" font-size="{fs1}" fill="#e2e6f5">{esc(l1)}</text>'
+            f'<text x="64" y="280" class="sg5" font-size="{fs2}" fill="#a9b5dc">{esc(l2).replace("·", f"<tspan fill=\"{accent}\">·</tspan>")}</text>'
+        )
+    else:
+        rs = fit(roles, 32, 860, 0.47)
+        role_block = f'<text x="64" y="262" class="sg5" font-size="{rs}" fill="#e2e6f5">{esc(roles)}</text>'
 
     rings = []
     for i, (r, dur, col) in enumerate([(70, 14, accent), (112, 22, "#4ea3ff"), (154, 30, VIOLET), (196, 40, ORANGE)]):
@@ -161,8 +171,8 @@ def build_hero(p, accent, fonts):
         f'<rect x="124" y="76" width="13" height="28" fill="{accent}">'
         f'<animate attributeName="x" values="124;124;{126 + cmd_w};{126 + cmd_w};124" keyTimes="0;.08;.3;.9;1" dur="7s" repeatCount="indefinite"/>'
         '<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect></g>'
-        f'<text x="60" y="208" class="sg" font-size="{ns}" letter-spacing="-2" fill="url(#name)">{esc(name)}</text>'
-        f'<text x="64" y="262" class="sg5" font-size="{rs}" fill="#c9cde6">{role_svg}</text>'
+        f'<text x="60" y="204" class="sg" font-size="{ns}" letter-spacing="-2" fill="url(#name)">{esc(name)}</text>'
+        f'{role_block}'
         f'<g class="in" font-size="19">{"".join(chips)}</g>'
         f'<g transform="translate(985 205)">{"".join(rings)}<circle r="26" fill="{accent}"/>'
         f'<text y="8" text-anchor="middle" {MONO} font-size="20" fill="#07101f">&lt;/&gt;</text></g></g>'
